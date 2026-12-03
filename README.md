@@ -3,7 +3,6 @@
 
 I'm a 26-year-old developer based in India, and I'm passionate about crafting digital experiences. 
 - Check out my [website](https://www.victicious.com) to Know more about me.
-- Explore my [blog](https://vikaspal.hashnode.dev/) where I share insights and learnings.
 - ⚡ Fun fact **I Design Sometimes!!!**
 
 ## 📦 Toolbox
